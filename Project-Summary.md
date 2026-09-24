@@ -1,4 +1,5 @@
-<img width="874" height="442" alt="WhatsApp Image 2026-09-24 at 08 25 33" src="https://github.com/user-attachments/assets/eeb4217f-108f-41b4-ac52-facb99c6ba45" />
+
+<img width="912" height="454" alt="Captura de pantalla de 2026-09-24 11-00-01" src="https://github.com/user-attachments/assets/6bf57a83-6335-457e-a8a1-1800b32a9e97" />
 
 Resumen
 
