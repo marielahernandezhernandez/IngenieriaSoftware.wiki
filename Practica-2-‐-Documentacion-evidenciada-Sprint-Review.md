@@ -154,5 +154,6 @@ Evidencias del trabajo realizado:
 <img width="248" height="88" alt="Captura de pantalla de 2026-11-01 01-09-09" src="https://github.com/user-attachments/assets/d586d424-2a9d-4ca7-a8ca-545dafc909c5" /> 
 
 - Tabla de justificación de las funciones: 
+<img width="656" height="554" alt="Captura de Pantalla 2026-10-31 a la(s) 21 12 31" src="https://github.com/user-attachments/assets/8bec5d47-90ff-4e81-9104-91673e19060c" />
 
 
