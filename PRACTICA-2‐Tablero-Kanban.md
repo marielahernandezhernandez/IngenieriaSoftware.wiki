@@ -7,6 +7,7 @@ El tablero permite visualizar y organizar las historias de usuario y las activid
 
 
 SPRINT 1
+
 <img width="582" height="564" alt="Captura de Pantalla 2026-10-31 a la(s) 21 27 15" src="https://github.com/user-attachments/assets/6d952a00-efdd-4a0e-8f4c-3c02fa52aced" />
 
 
